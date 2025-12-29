@@ -1,0 +1,32 @@
+.nav-item{
+    border-radius: 10px;
+    transition: 0.5s ease;
+    margin: 0px 10px;
+    padding: 0px 10px;
+}
+
+.nav-item:hover{
+    background-color: tomato;
+}
+
+.text-justify{
+    text-align: justify;
+}
+
+.bi-star-fill{
+    color:rgb(223, 223, 27);
+}
+
+.members li{
+    margin-bottom: 10px;
+    background-color: tomato;
+    text-align: center;
+    font-size: 25px;
+    border: 1px solid salmon;
+    border-radius: 10px;
+}
+
+.members li:hover{
+    background-color: black;
+    color: #fff;
+}
